@@ -1,0 +1,8 @@
+# the seeded icon library is personal and must not be redistributed
+library/
+# python
+__pycache__/
+*.pyc
+# rendered diagrams
+*.png
+out*.html
