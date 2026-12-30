@@ -7,11 +7,11 @@ Fork de [`caru-ini/stack-diagram`](https://github.com/caru-ini/stack-diagram) (M
 con tres cambios: **biblioteca de iconos local** (los logos se siembran una vez y a
 partir de ahí los diagramas se construyen sin tocar la red), **sin subida a ninguna
 galería pública** y **`name=URL` restringido a https** sin direcciones privadas.
-El detalle está en [`FORK.md`](skills/stack-diagram/FORK.md).
+El detalle está en [`FORK.md`](FORK.md).
 
 ## Instalación
 
-Copia `skills/stack-diagram/` al directorio de skills de tu agente:
+Copia el contenido de este repositorio al directorio de skills de tu agente:
 
 | Agente | Directorio |
 |---|---|
@@ -21,7 +21,7 @@ Copia `skills/stack-diagram/` al directorio de skills de tu agente:
 Luego siembra la biblioteca de iconos, una sola vez:
 
 ```bash
-python3 skills/stack-diagram/scripts/seed_library.py
+python3 scripts/seed_library.py
 ```
 
 Baja los catálogos de logos a `~/.stack-diagram/library` (unos 10 minutos). Desde ese

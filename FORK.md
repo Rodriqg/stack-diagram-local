@@ -27,6 +27,8 @@ its LICENSE are kept; this file records what changed and why.
    (no `file://`, no `localhost`, no RFC-1918 or cloud metadata host). Upstream
    passed any string straight to `urllib`.
 
+4. **`description` of `SKILL.md` translated to Spanish**, same triggers.
+
 ## Not changed
 
 Every drawing rule, the vendor name tables and aliases, `build.py`,
